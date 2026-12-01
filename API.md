@@ -1,0 +1,2 @@
+# REST API
+Start `uvicorn api:app --reload`. Open `/docs` for interactive documentation. `POST /predict` accepts a JSON object with every feature listed in `joblib.load('artifacts/model.joblib')['features']`. Use raw employee values, not encoded values. Returns `probability`, `risk`, `prediction` (0/1) and `model`. Missing or invalid inputs return HTTP 422. This local demonstration has no authentication; do not expose it publicly without access controls.
